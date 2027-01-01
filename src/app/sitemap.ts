@@ -26,6 +26,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+    {
+      url: "https://rasztabiga.me/cartracker/privacy",
+      lastModified: new Date("2027-01-01"),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+    {
+      url: "https://rasztabiga.me/cartracker/support",
+      lastModified: new Date("2027-01-01"),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
     ...postEntries,
   ];
 }
