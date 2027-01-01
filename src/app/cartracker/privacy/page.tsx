@@ -133,8 +133,8 @@ export default function PrivacyPage() {
             obsługa zgłoszenia, lub dłużej, jeśli wymaga tego prawo.
           </li>
           <li>
-            <strong>Odbiorcy</strong>: dostawca poczty e-mail, a także
-            uprawnione organy, jeśli wymaga tego prawo.
+            <strong>Odbiorcy</strong>: dostawca poczty e-mail (OVHcloud), a
+            także uprawnione organy, jeśli wymaga tego prawo.
           </li>
           <li>
             <strong>Dobrowolność</strong>: podanie danych jest dobrowolne, ale
@@ -302,8 +302,8 @@ export default function PrivacyPage() {
             requires, or longer if the law requires it.
           </li>
           <li>
-            <strong>Recipients</strong>: the email provider, and authorities
-            entitled to the data if the law requires it.
+            <strong>Recipients</strong>: the email provider (OVHcloud), and
+            authorities entitled to the data if the law requires it.
           </li>
           <li>
             <strong>Voluntary</strong>: providing the data is voluntary, but a
